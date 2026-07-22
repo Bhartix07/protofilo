@@ -301,6 +301,75 @@ h2 {
   color: #6c63ff;
 }
 
+.project-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.project-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-demo {
+  background: #6c63ff;
+  color: #fff !important;
+}
+
+.btn-demo:hover {
+  background: #5046e5;
+  transform: translateY(-2px);
+}
+
+.btn-github {
+  background: #24292e;
+  color: #fff !important;
+}
+
+.btn-github:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+
+.project-icon-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.project-icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(108, 99, 255, 0.12);
+  color: #6c63ff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.project-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: rgba(108, 99, 255, 0.1);
+  color: #6c63ff;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
 /* ============================= */
 /*           Blog Section        */
 /* ============================= */
