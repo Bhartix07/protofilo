@@ -301,6 +301,45 @@ h2 {
   color: #6c63ff;
 }
 
+.project-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.project-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-demo {
+  background: #6c63ff;
+  color: #fff !important;
+}
+
+.btn-demo:hover {
+  background: #5046e5;
+  transform: translateY(-2px);
+}
+
+.btn-github {
+  background: #24292e;
+  color: #fff !important;
+}
+
+.btn-github:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+
 /* ============================= */
 /*           Blog Section        */
 /* ============================= */
